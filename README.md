@@ -1,8 +1,8 @@
 # Olá, eu sou o Rafael 👋
 
-### 💻 Web Developer / Backend Developer
+### 💻 Backend Developer
 
-Desenvolvedor focado em criar soluções digitais eficientes, escaláveis e modernas para a web. Apaixonado por tecnologia, código limpo e aprendizado contínuo.
+Desenvolvedor com experiência na construção de aplicações e sites completos, responsivos e com ótimo desempenho. Atualmente, meu foco é em desenvolvimento backend, e estar mais próximo do backend foi uma decisão estratégica.
 
 ---
 
